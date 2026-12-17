@@ -1,0 +1,9 @@
+# ボスが前回配置位置からこの距離を超えて動いたらプレイヤーが追従する
+follow-max-gap: 0.75
+# 視線によるプレイヤー探索距離。見つからない場合はボスから半径32ブロック
+look-range: 32
+bosses:
+  knight:  { mob: HW_Ctrl_HeadlessKnight, name: 首なし騎士,   skills: [ {name: カボチャ投げ, cd: 4}, {name: 突進, cd: 8}, {name: 下馬, cd: 5}, {name: 回転斬り, cd: 4}, {name: 激昂, cd: 2} ] }
+  hag:     { mob: HW_Ctrl_GrandHag,       name: 大魔女,       skills: [ {name: 呪いの雨, cd: 6}, {name: コウモリ召喚, cd: 15}, {name: 瞬間移動, cd: 4}, {name: 分身, cd: 30}, {name: 連鎖雷, cd: 12}, {name: ノヴァ, cd: 15}, {name: 吸命, cd: 20} ] }
+  vampire: { mob: HW_Ctrl_VampireCount,   name: 吸血鬼の伯爵, skills: [ {name: 血の刃, cd: 8}, {name: コウモリ化, cd: 12}, {name: 血の霧, cd: 20}, {name: 血の鎖, cd: 10}, {name: 血の盾, cd: 20}, {name: 夜の帳, cd: 15}, {name: 宵闇, cd: 30}, {name: 眷属召喚, cd: 30}, {name: 血の契約, cd: 25} ] }
+  king:    { mob: HW_Ctrl_PumpkinKing,    name: カボチャ大王, skills: [ {name: 薙ぎ払い, cd: 5, group: 普通の技}, {name: カボチャの雨, cd: 13, group: 普通の技}, {name: 大王の眼, cd: 11, group: 普通の技}, {name: 引き寄せ, cd: 15, group: 普通の技}, {name: 踏みつけ, cd: 2, group: 普通の技}, {name: 鐘, cd: 60, group: 形態の仕掛け}, {name: 隠れる, cd: 40, group: 形態の仕掛け}, {name: 衣装替え, cd: 20, group: 形態の仕掛け}, {name: 真夜中の鐘, cd: 60, group: 形態の仕掛け}, {name: 呪いの鎖, cd: 25, group: 大技}, {name: 浮遊砲台, cd: 45, group: 大技}, {name: 呪いの印, cd: 35, group: 大技}, {name: メテオ, cd: 45, group: 大技}, {name: 光の格子, cd: 50, group: 大技}, {name: 大爆発, cd: 55, group: 大技}, {name: 鬼火, cd: 45, group: 新しい技}, {name: 頭割り, cd: 50, group: 新しい技}, {name: 地割れ, cd: 30, group: 新しい技}, {name: 魂吸い, cd: 50, group: 新しい技}, {name: 手下, cd: 60, group: 新しい技}, {name: 掴んで投げる, cd: 35, group: 新しい技}, {name: 反射の盾, cd: 50, group: 新しい技} ] }

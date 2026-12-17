@@ -1,0 +1,23 @@
+name: BossPossess
+version: 0.2.0
+main: jp.chiikawa.bosspossess.BossPossessPlugin
+api-version: '1.21.8'
+depend: [MythicMobs]
+description: ハロウィンボスの操作と Fabric MOD 連携
+commands:
+  possess:
+    description: ボスに乗り移る
+    usage: /possess <knight|hag|vampire|king>
+    permission: bosspossess.use
+  unpossess:
+    description: 乗り移りを解除する
+    usage: /unpossess
+    permission: bosspossess.use
+  bosspossess:
+    description: 設定を再読み込みする
+    usage: /bosspossess reload
+    permission: bosspossess.use
+permissions:
+  bosspossess.use:
+    description: ボスの操作と設定の再読み込み
+    default: op
